@@ -1,0 +1,12 @@
+{
+  "name": "vercel-vite-stripe-example",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd app && npm install && npm run build",
+    "dev": "cd app && npm install && npm run dev"
+  },
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
